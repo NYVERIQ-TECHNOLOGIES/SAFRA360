@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="120" fill="#123D2B"/>
+  <path d="M144 320c48-16 80-48 96-96 16 48 48 80 96 96-48 16-80 48-96 96-16-48-48-80-96-96Z" fill="#A3D977"/>
+  <path d="M256 112c64 0 112 48 112 112 0 40-16 72-48 96-16-48-40-80-64-96V112Z" fill="#2E7D4F"/>
+  <circle cx="256" cy="256" r="144" stroke="#F5F4EC" stroke-width="12" opacity=".35"/>
+  <text x="256" y="430" text-anchor="middle" font-family="Arial, sans-serif" font-size="44" font-weight="700" fill="#F5F4EC">SAFRA360</text>
+</svg>
